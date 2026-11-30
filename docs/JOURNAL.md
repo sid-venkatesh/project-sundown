@@ -4,6 +4,12 @@ Newest first. Stable ops + product spec: [LIVE.md](LIVE.md).
 
 ---
 
+## 2026-12-01 — Agent kit 3.3 (skills + harness index)
+
+- **Shipped:** Replaced Harness V2 phase drops with kit **3.3** from [siddharth_venkatesh](https://github.com/sid-venkatesh/siddharth_venkatesh): `harness/HARNESS.md` + `harness/JOURNAL.md` only; `.cursor/skills/{oneshot,plan,review,fix,sync,push}-s` and `.cursor/rules/sid-sundown.mdc`. Repo pins in `docs/AGENT-CONVENTIONS.md`; `docs/LIVE.md` session workflow updated. Canonical GitHub refs stay **`sid-venkatesh`** (reverted mistaken `sid-venkatesh-nz` doc churn).
+- **Key files:** `.cursor/**`, `harness/**`, `docs/AGENT-CONVENTIONS.md`, `docs/LIVE.md`.
+- **Gaps:** uncommitted until `/push-s`; local `origin` may still point at `sid-venkatesh-nz` on GitHub until owner retargets remote.
+
 ## 2026-11-29 — Launch pass (Action issue upsert, web deps, npm 0.1.2 pending)
 
 - **Shipped:** Weekly Action passes `GH_TOKEN`, ensures `sundown` label, fails job on `--issue` error; issue [#1](https://github.com/sid-venkatesh/project-sundown/issues/1) upserts on `main`. npm **0.1.1** on registry; workspace CLI **0.1.2** (`--issue` parity) until next `npm publish -w sundown-cli`. Web: `next` / `tar` bumped; landing footer `npx sundown-cli .`. Optional `scripts/schedule-linkedin-zernio.mjs` + `.env.example` `ZERNIO_API_KEY`.
