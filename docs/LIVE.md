@@ -38,7 +38,7 @@ Local dev: [README.md](../README.md). Session history: [JOURNAL.md](JOURNAL.md).
 
 ### Session workflow
 
-Agent harness in [`harness/`](../harness/) — ported from **siddharth_venkatesh** Harness V2.
+Agent kit **3.3**: [`harness/HARNESS.md`](../harness/HARNESS.md) + `/oneshot-s` … `/push-s` in `.cursor/skills/` (from **siddharth_venkatesh**).
 
 ---
 
@@ -254,7 +254,7 @@ Same engine as web; Tier 1 offline where possible; `--fail-on-days` for CI gates
 | `apps/web/app/*` | Next.js routes + API |
 | `apps/web/vercel.json` | Vercel install/build from monorepo root |
 | `registry/*.json` | Seeds and overrides |
-| `harness/*` | V2 agent kit |
+| `harness/` | Kit index + journal; skills in `.cursor/skills/*-s` |
 | [`.env.example`](../.env.example) | CLI + optional `REGISTRY_PATH`, `GITHUB_TOKEN` for web scans |
 | [start.bat](../start.bat) | Windows: install if needed, build engine, `next dev` on `apps/web` |
 | [scripts/dev.mjs](../scripts/dev.mjs) | `npm run dev` → build engine + `@sundown/web` |

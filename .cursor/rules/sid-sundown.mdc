@@ -1,0 +1,8 @@
+---
+description: project_sundown (Sundown) agent defaults
+alwaysApply: true
+---
+
+Canonical Sid kit: `/oneshot-s` and `plan-s` … `push-s` in `.cursor/skills/`. Pins: `docs/AGENT-CONVENTIONS.md`. Not Cursor `/review` or `/goal`.
+
+**Ship (hard rule):** Agents **never** push `main`, **never** merge PRs, unless Sid explicitly asks **this turn**. `/push-s` = feature branch + **PR only** (`gh pr create`). Sid merges; Vercel deploys from `main` after merge.
